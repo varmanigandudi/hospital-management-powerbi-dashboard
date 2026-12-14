@@ -41,20 +41,21 @@ This project demonstrates the use of Power BI to transform hospital management d
 
 ## Dashboard Screenshots
 
+
 ### 1. Hospital Management Overview
-![Hospital Overview](Screenshots/dashboard1.webp)
+![Hospital Overview](Screenshots/dashboard1.png)
 
 ### 2. Appointment Demand
-![Appointment Demand](Screenshots/appointment_demand.webp)
+![Appointment Demand](Screenshots/appointment_demand.png)
 
 ### 3. Patient Appointment Behaviour
-![Patient Appointment Behaviour](Screenshots/patient%20appointment%20behaviour.webp)
+![Patient Appointment Behaviour](Screenshots/patient%20appointment%20behaviour.png)
 
 ### 4. Treatment Performance
-![Treatment Performance](Screenshots/treatment%20performance.webp)
+![Treatment Performance](Screenshots/treatment%20performance.png)
 
 ### 5. Doctor and Room Performance
-![Doctor and Room Performance](Screenshots/doctor%20and%20room%20performance.webp)
+![Doctor and Room Performance](Screenshots/doctor%20and%20room%20performance.png)
 
 ### 6. Appointment and Treatment Problems
-![Appointment and Treatment Problems](Screenshots/appointment%20and%20tratment%20problems.webp)
+![Appointment and Treatment Problems](Screenshots/appointment%20and%20tratment%20problems.png)
